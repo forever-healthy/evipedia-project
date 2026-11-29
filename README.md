@@ -12,6 +12,7 @@ Everything Evipedia knows is open to build on, with ready-made tools for every c
 
 All content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it freely, credit evipedia.ai, and link back to a review where practical.
 
+This project is part of the Forever Healthy [Longevity AI Stack](https://forever-healthy.org/longevity-ai-stack/).
 
 ## Start Here
 
