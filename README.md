@@ -17,7 +17,7 @@ This project is part of the Forever Healthy [Longevity AI Stack](https://forever
 ## Start Here
 
 * **I want Evipedia in my browser** → the [browser extension](#browser-extension)
-* **I want my AI agent to use Evipedia** → [AI Integration](/integration), the [MCP Server](#mcp-server), the [AI plugin](#ai-plugin), or [Grok Bot](#grok-bot)
+* **I want my AI agent to use Evipedia** → [AI Integration](https://evipedia.ai/integration), the [MCP Server](#mcp-server), the [AI plugin](#ai-plugin), or [Grok Bot](#grok-bot)
 * **I want Evipedia on my own website** → the [JavaScript widget](#javascript-widget) — one script tag
 * **I want to query the data myself** → the [HTTP API](#http-api) — every review as Markdown or JSON
 * **I want the whole corpus** → either [via theAPI](#full-corpus) as JSONL, or on [Hugging Face](https://huggingface.co/forever-healthy)
